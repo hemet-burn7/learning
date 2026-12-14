@@ -296,9 +296,9 @@ flowchart LR
 
 [목차로 돌아가기](README.md) · [다음: 기능 개발과 디버깅](10-feature-development-and-debugging.md)
 
-[business]: ../../../x-diagnostic-result/_docs/business.md
-[overview]: ../../../x-diagnostic-result/_docs/overview.md
-[design]: ../../../x-diagnostic-result/_docs/design/diagnostic-result.classdiagram.md
+[business]: ../../../x-diagnostic-result/artifacts/business/screens.md
+[overview]: ../../../x-diagnostic-result/artifacts/modeling/diagnostic-result/overview.md
+[design]: ../../../x-diagnostic-result/artifacts/modeling/diagnostic-result/index.md
 [received]: ../../../x-diagnostic-result/backend/diagnostic-result/src/main/kotlin/com/projectx/diagnosticresult/infrastructure/eventbus/ReceivedEventsConfig.kt
 [topics]: ../../../x-diagnostic-result/backend/diagnostic-result/src/main/kotlin/com/projectx/diagnosticresult/infrastructure/eventbus/TopicRegistry.kt
 [subscription]: ../../../x-diagnostic-result/backend/diagnostic-result/src/main/kotlin/com/projectx/diagnosticresult/infrastructure/eventbus/EventBusSubscriptionInitializer.kt

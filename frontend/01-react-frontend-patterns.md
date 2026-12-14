@@ -2145,7 +2145,7 @@ DR · NU 는 킷 `DatePicker` 를 그대로 쓴다(NU `MealOrders.tsx:303` 툴�
 
 같은 내용이 문서에 있다.
 
-`x-nutrition/_docs/design/design-system-gaps.md:62-72`
+`x-nutrition/artifacts/design/gaps/design-system-gaps.md:62-72`
 ```markdown
 ## 5. 눌러서 거르는 요약 수치 (interactive Statistic)
 
@@ -2189,9 +2189,9 @@ PA 도 같은 방식이다. 슬롯 운영 달력은 킷 `MonthView` 대신 CSS �
 
 | 레포 | 위치 | 코드에서 시안을 가리키는 예 |
 |---|---|---|
-| DR | `x-diagnostic-result/_docs/views/*.html`(+ `_shared.css`) | `useContainerTier.ts` 주석: `diagnostic-result-view-full.html`(L) · `diagnostic-result-view-compact.html`(M·S) |
+| DR | `x-diagnostic-result/artifacts/design/views/*.html`(+ `_shared.css`) | `useContainerTier.ts` 주석: `diagnostic-result-view-full.html`(L) · `diagnostic-result-view-compact.html`(M·S) |
 | PA | `x-patient-appointment/artifacts/design/views/*.html` | `routes.tsx` 주석: "시안 파일명과 1:1(`_docs/view/configuration.html`)" |
-| NU | `x-nutrition/_docs/views/*.html` | 각 view 머리 주석 |
+| NU | `x-nutrition/artifacts/design/views/*.html` | 각 view 머리 주석 |
 
 NU 의 view 는 머리 주석에 시안 파일과 그 안의 라벨(L7 · L9 …)을 적어, 코드와 시안을 오가기 쉽게 한다.
 
@@ -3390,4 +3390,4 @@ DR `useRangedObservations` 는 `loading` 을 `useState` 로 두지 않는다. �
 - 레포별 프론트 규칙: `x-diagnostic-result/frontend/CLAUDE.md` · `x-patient-appointment/frontend/CLAUDE.md` · `x-nutrition/frontend/CLAUDE.md`
 - 디자인킷 정본: 각 레포 `frontend/node_modules/@x-ehr/design-system/llms.txt` → `docs/components/index.md` · `docs/components/<이름>.md`
 - 킷 부재 기록: 각 레포 `_docs/design/design-system-gaps.md`(정본 예시 `x-patient-appointment`)
-- HTML 시안: `x-diagnostic-result/_docs/views/` · `x-patient-appointment/artifacts/design/views/` · `x-nutrition/_docs/views/`
+- HTML 시안: `x-diagnostic-result/artifacts/design/views/` · `x-patient-appointment/artifacts/design/views/` · `x-nutrition/artifacts/design/views/`
