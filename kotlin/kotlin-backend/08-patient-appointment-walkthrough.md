@@ -271,7 +271,7 @@ cd x-patient-appointment/backend
 [목차](README.md) · [이전](07-clinical-care-walkthrough.md) · [다음](09-diagnostic-result-walkthrough.md)
 
 [backend-guide]: ../../../x-patient-appointment/backend/CLAUDE.md
-[design]: ../../../x-patient-appointment/_docs/design/patient-appointment.classdiagram.md
+[design]: ../../../x-patient-appointment/artifacts/modeling/patient-appointment/overview.md
 [settings]: ../../../x-patient-appointment/backend/settings.gradle.kts
 [controller]: ../../../x-patient-appointment/backend/patient-appointment/src/main/kotlin/com/projectx/patientappointment/presentation/AppointmentController.kt
 [queries]: ../../../x-patient-appointment/backend/patient-appointment/src/main/kotlin/com/projectx/patientappointment/infrastructure/queries/AppointmentQueries.kt
@@ -299,7 +299,7 @@ cd x-patient-appointment/backend
 [inbox-dispatcher]: ../../../x-patient-appointment/backend/patient-appointment/src/main/kotlin/com/projectx/patientappointment/infrastructure/inbox/InboxDispatcher.kt
 [inbox-tx]: ../../../x-patient-appointment/backend/patient-appointment/src/main/kotlin/com/projectx/patientappointment/infrastructure/inbox/InboxTxService.kt
 [reply-handler]: ../../../x-patient-appointment/backend/patient-appointment/src/main/kotlin/com/projectx/patientappointment/application/integrationevents/eventhandling/AppointmentRequestHandler.kt
-[medication-design]: ../../../x-patient-appointment/_docs/design/medication-destination.classdiagram.md
+[medication-design]: ../../../x-patient-appointment/artifacts/modeling/medication-destination/overview.md
 [bundle-test]: ../../../x-patient-appointment/backend/patient-appointment/src/test/kotlin/com/projectx/patientappointment/application/BookBundleOverbookLineTest.kt
 [move-test]: ../../../x-patient-appointment/backend/patient-appointment/src/test/kotlin/com/projectx/patientappointment/application/BookBundleMovePartnerTest.kt
 [planned-test]: ../../../x-patient-appointment/backend/patient-appointment/src/test/kotlin/com/projectx/patientappointment/application/PlannedEncounterOutpatientTest.kt
